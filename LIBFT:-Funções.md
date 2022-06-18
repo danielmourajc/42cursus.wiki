@@ -1,133 +1,90 @@
-## FUNÇÕES PARA MANIPULAÇÃO DE STRING:
-#### FT_ITOA
->converte inteiro para string ASCII.
+## FUNÇÕES PARA MANIPULAÇÃO DE STRING
+**FT_ITOA:** Converte um Inteiro para String ASCII.
 
-#### FT_ATOI
->converter string ASCII para inteiro.
+**FT_ATOI:** Converte uma String ASCII para Inteiro.
 
-#### FT_STRLEN
->encontrar o comprimento da string.
+**FT_STRLEN:** Encontra o comprimento da String.
 
-#### FT_STRDUP
-salvar uma cópia de uma string (com malloc).
+**FT_STRDUP:** Salva uma cópia de uma String (com Malloc).
 
-#### FT_STRCHR
-localizar caractere na string (primeira ocorrência).
+**FT_STRCHR:** Localiza um determinado caractere em uma String (primeira ocorrência).
 
-#### FT_STRRCHR
-localizar caractere na string (última ocorrência).
+**FT_STRRCHR:** Localiza um determinado caractere em uma String (última ocorrência).
 
-#### FT_SPLIT
-dividir a string, com o caractere especificado como delimitador, em uma matriz de strings.
+**FT_SPLIT:** Divide a String com o caractere especificado como delimitador em uma matriz de Strings.
 
-#### FT_STRJOIN
-concatenar duas strings em uma nova string com malloc.
+**FT_STRJOIN:** Concatenar duas Strings em uma nova String com Malloc.
 
-#### FT_STRTRIM
-apara o início e o fim da string com os caracteres especificados.
+**FT_STRTRIM:** Apara o início e o fim da String com os caracteres especificados.
 
-#### FT_STRNCMP
-comparar strings (limitado por tamanho).
+**FT_STRNCMP:** Compara Strings (limitado por tamanho).
 
-#### FT_STRITERI
-Aloca com malloc e retorna uma nova string, que é o resultado da concatenação de 's1' e 's2'.
+**FT_STRITERI:** Aloca uma String com Malloc e retorna uma nova String, que é o resultado da concatenação de 's1' e 's2'.
 
-#### FT_STRLCPY
-cópia de string limitada por tamanho.
+**FT_STRLCPY:** Faz a cópia de uma String (limitada por tamanho).
 
-#### FT_STRLCAT
-concatenação de strings limitadas por tamanho.
+**FT_STRLCAT:** Concatena Strings (limitadas por tamanho).
 
-#### FT_SUBSTR
-extrair substring da string.
+**FT_SUBSTR:** Extrai uma substring de uma String.
 
-#### FT_STRMAPI
-crie uma nova string a partir da modificação da string com a função especificada.
+**FT_STRMAPI:** Cria uma nova String a partir da modificação da String com a função especificada.
 
-#### FT_STRNSTR
-localizar uma substring em uma string (limitada por tamanho).
+**FT_STRNSTR:** Localiza uma substring em uma String (limitada por tamanho).
 
-## FUNÇÕES PARA MANIPULAÇÃO DE MEMÓRIA:
-#### FT_BZERO
-escreve zeros em uma string de bytes.
+## FUNÇÕES PARA MANIPULAÇÃO DE MEMÓRIA
+**FT_BZERO:** Escreve zeros em uma String de bytes.
 
-#### FT_CALLOC
-alocação de memória.
+**FT_CALLOC:** Alocação de memória.
 
-#### FT_MEMSET
-escreve um byte em uma string de bytes.
+**FT_MEMSET:** Escreve um byte em uma String de bytes.
 
-#### FT_MEMCHR
-localizar byte na cadeia de bytes.
+**FT_MEMCHR:** Localiza byte na cadeia de bytes.
 
-#### FT_MEMCPY
-área de memória de cópia.
+**FT_MEMCPY:** Área de memória de cópia.
 
-#### FT_MEMMOVE
-copiar cadeia de bytes.
+**FT_MEMMOVE:** Copia cadeia de bytes.
 
-#### FT_MEMCMP
-comparar cadeia de bytes.
+**FT_MEMCMP:** Compara cadeia de bytes.
 
-## FUNÇÕES PARA CLASSIFICAÇÃO DE CARACTERES:
-#### FT_ISALPHA
-teste de caracteres alfabéticos.
+## FUNÇÕES PARA CLASSIFICAÇÃO DE CARACTERES
+**FT_ISALPHA:** Teste de caracteres alfabéticos.
 
-#### FT_ISDIGIT
-teste de caractere de dígito decimal.
+**FT_ISDIGIT:** Teste de caractere de dígito decimal.
 
-#### FT_ISALNUM
-teste de caracteres alfanuméricos.
+**FT_ISALNUM:** Teste de caracteres alfanuméricos.
 
-#### FT_ISASCII
-teste para caracteres ASCII.
+**FT_ISASCII:** Teste para caracteres ASCII.
 
-#### FT_ISPRINT
-teste de caracteres de impressão (incluindo caracteres de espaço).
+**FT_ISPRINT:** Teste de caracteres de impressão (incluindo caracteres de espaço).
 
-#### FT_TOUPPER
-conversão de letras minúsculas para maiúsculas.
+**FT_TOUPPER:** Converte letras minúsculas para maiúsculas.
 
-#### FT_TOLOWER
-conversão de letras maiúsculas para minúsculas.
+**FT_TOLOWER:** Converte letras maiúsculas para minúsculas.
 
-## FUNÇÕES DE ENTRADA E SAÍDA:
-#### FT_PUTCHAR_FD
-saída de um caractere para determinado arquivo.
+## FUNÇÕES DE ENTRADA E SAÍDA
+**FT_PUTCHAR_FD:** Impressão de caractere para determinado arquivo.
 
-#### FT_PUTNBR_FD
-saída inteira para determinado arquivo.
+**FT_PUTNBR_FD:** Impressão de inteiros para determinado arquivo.
 
-#### FT_PUTSTR_FD
-string de saída para determinado arquivo.
+**FT_PUTSTR_FD:** Impressão de String para determinado arquivo.
 
-#### FT_PUTENDL_FD
-string de saída para determinado arquivo com nova linha.
+**FT_PUTENDL_FD:** Impressão de String para determinado arquivo com nova linha.
 
-## FUNÇÕES DE LISTAS ENCADEADAS:
-#### FT_LSTNEW
-criar nova lista.
+## FUNÇÕES DE LISTAS ENCADEADAS
+**FT_LSTNEW:** Cria uma nova lista.
 
-#### FT_LSTSIZE
-contar elementos de uma lista.
+**FT_LSTSIZE:** Conta os elementos de uma lista.
 
-#### FT_LSTLAST
-encontre o último elemento da lista.
+**FT_LSTLAST:** Encontra o último elemento da lista.
 
-#### FT_LSTADD_BACK
-adicionar novo elemento no final da lista.
+**FT_LSTADD_BACK:** Adiciona um novo elemento no Final da lista.
 
-#### FT_LSTADD_FRONT
-adicionar novo elemento no início da lista.
+**FT_LSTADD_FRONT:** Adiciona um novo elemento no Início da lista.
 
-#### FT_LSTDELONE
-excluir elemento da lista.
+**FT_LSTDELONE:** Exclui elemento da lista.
 
-#### FT_LSTCLEAR
-exclua a sequência de elementos da lista de um ponto de partida.
+**FT_LSTCLEAR:** Exclui a sequência de elementos da lista de um ponto de partida.
 
-#### FT_LSTITER
-aplicar função ao conteúdo de todos os elementos da lista.
+**FT_LSTITER:** Aplica a função ao conteúdo de todos os elementos da lista.
 
-#### FT_LSTMAP
-aplicar função ao conteúdo de todos os elementos da lista em nova lista.
+**FT_LSTMAP:** Aplica a função ao conteúdo de todos os elementos da lista em uma nova lista.
