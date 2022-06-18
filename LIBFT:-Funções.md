@@ -1,12 +1,12 @@
 ## FUNÇÕES PARA MANIPULAÇÃO DE STRING:
 #### FT_ITOA
-converte inteiro para string ASCII.
+>converte inteiro para string ASCII.
 
 #### FT_ATOI
-converter string ASCII para inteiro.
+>converter string ASCII para inteiro.
 
 #### FT_STRLEN
-encontrar o comprimento da string.
+>encontrar o comprimento da string.
 
 #### FT_STRDUP
 salvar uma cópia de uma string (com malloc).
