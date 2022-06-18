@@ -1,4 +1,4 @@
-# Conquistas Estáticas
+## Conquistas Estáticas
 Assistir todos os vídeos do C Piscine.<br>
 Visitou Codam<br>
 Completou os círculos internos em 6 meses.<br>
@@ -42,7 +42,7 @@ Visitou o campus 42 em Paris.<br>
 Visitou o campus de 21 Moscou.<br>
 Você passou o C Piscine! Bem-vindo ao 42!<br>
 <br>
-# Conquistas Evolutivas
+## Conquistas Evolutivas
 Assisti a 10 vídeos do e-learning.<br>
 Coletou 100 pontos de carteira.<br>
 Criado 1 slot de avaliação.<br>
